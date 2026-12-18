@@ -1,4 +1,4 @@
- name: FitPluse CI
+name: FitPluse CI
 
 on:
   push:
@@ -20,4 +20,4 @@ jobs:
           test -f README.md || { echo "README.md is missing"; exit 1; }
           test -f plans.html || { echo "plans.html is missing"; exit 1; }
       - name: Build message
-        run: echo "FitPulse build passed" 
+        run: echo "FitPluse build passed" 
