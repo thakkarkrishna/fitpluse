@@ -1,4 +1,4 @@
- name: FitPulse CI
+name: FitPulse CI
 
 on:
   push:
